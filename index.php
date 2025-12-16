@@ -73,6 +73,7 @@ $car = new Car("BMW", "RED");
   <a href="./Abstraction.php">Abstraction</a>
   <a href="./traits.php">Traits</a>
   <a href="./staticmethods.php">Static Methods</a>
+  <a href="./practice.php">Practice</a>
 </body>
 
 </html>

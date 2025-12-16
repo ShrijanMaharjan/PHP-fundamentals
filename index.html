@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <form action="" method="post">
+      <label id="dis" style="color: red"></label>
+      Username:
+      <input
+        type="text"
+        name="username"
+        id="username"
+        placeholder="Enter your usename"
+      /><br /><br />
+      Password:
+      <input
+        type="password"
+        name="password"
+        id="password"
+        placeholder="Enter your password"
+      /><br />
+      <button id="submit" type="submit">Submit</button>
+    </form>
+    <script
+      src="https://code.jquery.com/jquery-3.6.0.min.js"
+      type="text/javascript"
+    ></script>
+    <script type="text/javascript">
+      $(document).ready(function () {
+        $("#submit").click(function () {
+          var username = $("#username").val();
+          var password = $("#password").val();
+          if (username == "") {
+            $("#dis").html("<span>Please enter your username!</span>");
+            return false;
+          }
+          if (password == "") {
+            $("#dis").html("<span>Please enter your password</span>");
+            return false;
+          }
+          if (password.length < 8) {
+            $("#dis").html("<span>Please enter atleast 8 characters</span>");
+            return false;
+          }
+        });
+      });
+    </script>
+  </body>
+</html>
